@@ -4,7 +4,8 @@
 }
 body{
   height: 100vh;
-  background-image: linear-gradient(#D8c7FF, #E8D1FF);
+ background: linear-gradient(135deg, #93B1B5, #2471be);
+
 }
 .container{
 width: 640px;
@@ -42,7 +43,8 @@ padding: 40px 50px;
   margin: auto;
   width: 250px;
   height: 65px;
-  background: #553f9a;
+  
+  background-image: linear-gradient(315deg, #4b73e0, #284b8d);
   color: white;
   font-size:25px ;
   font-weight:500px ;
